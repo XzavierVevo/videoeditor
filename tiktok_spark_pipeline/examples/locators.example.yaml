@@ -1,0 +1,30 @@
+# Copy to locators.yaml. Replace every REPLACE_ME after recording with Appium Inspector.
+# TikTok app build: (note your version here)
+
+profile:
+  # Bottom navigation "Profile" tab — use Inspector to copy XPath or accessibility id
+  profile_tab_xpath: //android.widget.TextView[@text='REPLACE_ME_PROFILE_TAB']
+  # Visible @handle on profile screen
+  handle_xpath: //android.widget.TextView[contains(@text,'@')]
+
+spark:
+  steps:
+    - type: sleep
+      seconds: 3
+    # Example: open overflow menu on the video
+    - type: click_xpath
+      xpath: //android.widget.ImageView[@content-desc='REPLACE_ME_MORE']
+    - type: sleep
+      seconds: 1
+    - type: click_xpath
+      xpath: //android.widget.TextView[@text='REPLACE_ME_AD_SETTINGS']
+    - type: sleep
+      seconds: 1
+    - type: click_xpath
+      xpath: //android.widget.Switch[REPLACE_ME_AUTH_TOGGLE]
+    - type: sleep
+      seconds: 1
+    - type: click_xpath
+      xpath: //android.widget.TextView[@text='REPLACE_ME_GENERATE_OR_COPY']
+    - type: read_clipboard
+      wait_before: 1.0

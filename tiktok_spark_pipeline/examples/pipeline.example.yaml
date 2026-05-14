@@ -1,0 +1,20 @@
+# Copy to pipeline.yaml next to your jobs CSV and edit paths.
+
+expected_tiktok_handle: your_handle_without_at
+cookies_path: secrets/tiktok_cookies.txt
+locators_path: locators.yaml
+artifacts_dir: artifacts
+state_path: artifacts/state.jsonl
+
+upload_retries: 1
+appium_retries: 2
+
+appium:
+  server_url: http://127.0.0.1:4723
+  udid: emulator-5554
+  app_package: com.zhiliaoapp.musically
+  # app_activity: null
+  no_reset: true
+
+spark:
+  authorization_days_option: null

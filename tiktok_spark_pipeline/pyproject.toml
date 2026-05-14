@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiktok-spark-pipeline"
+version = "0.1.0"
+description = "Sequential TikTok web upload + Appium Spark authorization"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tiktok-uploader>=1.0.0",
+    "playwright>=1.40.0",
+    "Appium-Python-Client>=3.1.0",
+    "PyYAML>=6.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+tiktok-spark-pipeline = "tiktok_spark_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tiktok_spark_pipeline*"]

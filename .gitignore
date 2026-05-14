@@ -1,0 +1,18 @@
+# TikTok Spark pipeline
+secrets/
+.venv/
+node_modules/
+tiktok_spark_pipeline/node_modules/
+artifacts/
+*.pyc
+__pycache__/
+
+# Auto-downloaded Real-ESRGAN binary (caption_tool/upscale.py)
+tools/realesrgan/
+
+# Per-source AI upscale cache (created next to source videos)
+.upscaled/
+
+# Generated outputs - keep folder, ignore contents
+Videos Created/*
+!Videos Created/.gitkeep

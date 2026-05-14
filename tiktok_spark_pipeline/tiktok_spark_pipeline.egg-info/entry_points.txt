@@ -1,0 +1,2 @@
+[console_scripts]
+tiktok-spark-pipeline = tiktok_spark_pipeline.cli:main

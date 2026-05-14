@@ -1,0 +1,22 @@
+{
+  "workflow": "one_video_many",
+  "single_video_path": "C:/Users/Gibson/Downloads/4 (1).MP4",
+  "output_dir": "C:/Users/Gibson/Desktop/video editor tool/Videos Created",
+  "ffmpeg_path": "C:/Users/Gibson/Desktop/video editor tool/ffmpeg-2026-04-30-git-cc3ca17127-full_build/bin/ffmpeg.exe",
+  "ffprobe_path": "C:/Users/Gibson/Desktop/video editor tool/ffmpeg-2026-04-30-git-cc3ca17127-full_build/bin/ffprobe.exe",
+  "bottom_margin_pct": 12.0,
+  "preview_seconds": 0.0,
+  "target_lines": 2,
+  "font_size_boost_pct": 88.0,
+  "vertical_spacing": 0.66,
+  "stroke_size_frac": 0.075,
+  "caption_vertical_up_px": 0.0,
+  "use_nvenc": false,
+  "ai_upscale_enabled": true,
+  "ai_upscale_model": "realesrgan-x4plus",
+  "realesrgan_path": "",
+  "dated_output_subfolder": true,
+  "video_list": [],
+  "captions_text": "me after joining the site 😭",
+  "window_geometry": "2558x1348+2553+0"
+}
